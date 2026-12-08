@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mesa de D&D — Jorge Valero</title>
+<meta name="description" content="Rol en red local. Una mesa de rol entera en red local. Sin cuentas, sin cuotas.">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e8e6e1'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%2315161a' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="../assets/fonts/fuentes.css">
+<link rel="stylesheet" href="../assets/css/estilo.css">
+</head>
+<body class="pag-proyecto" data-base="../">
+<a class="saltar" href="#contenido" data-en="Skip to the work">Saltar al trabajo</a>
+
+<header class="barra">
+  <a class="barra__marca" href="../index.html">Jorge Valero</a>
+  <nav class="barra__nav">
+    <a href="../index.html#trabajo"><span data-en="Work">Trabajo</span></a>
+    <a href="../index.html#perfil"><span data-en="Profile">Perfil</span></a>
+    <a href="../index.html#contacto"><span data-en="Contact">Contacto</span></a>
+  </nav>
+  <a class="cv cv--barra" href="../assets/cv/CV_Jorge_Valero.pdf" data-en-href="../assets/cv/CV_Jorge_Valero_EN.pdf" download
+     aria-label="Descargar el CV de Jorge Valero en PDF" data-en-aria="Download the CV of Jorge Valero as a PDF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6.5 10.5 12 16l5.5-5.5M4 20h16"/></svg><span data-en="Download CV">Descargar CV</span></a>
+  <button class="idioma" id="idioma" type="button" lang="en" aria-label="Read this portfolio in English" hidden>English</button>
+</header>
+<main id="contenido">
+
+  <article class="proyecto" style="--c:#e8b33d">
+    <header class="proyecto__cab">
+      <a class="volver linea" href="../index.html#trabajo" style="--d:0ms"><span data-en="← All work">← Todo el trabajo</span></a>
+      <p class="meta linea" style="--d:60ms">Fig. 04 · <span data-en="Role-playing over LAN">Rol en red local</span></p>
+      <h1 class="proyecto__nombre"><span class="mascara"><span style="--d:120ms" data-en="D&amp;amp;D Table">Mesa de D&amp;D</span></span></h1>
+      <span class="estado linea" style="--d:200ms" data-en="Early development">En desarrollo temprano</span>
+      <p class="proyecto__lema linea" style="--d:240ms" data-en="A whole role-playing table on the local network. <em>No accounts, no subscriptions.</em>">Una mesa de rol entera en red local. <em>Sin cuentas, sin cuotas.</em></p>
+      <dl class="spec linea" style="--d:320ms"><div><dt data-en="Year">Año</dt><dd data-en="2025 — present">2025 — hoy</dd></div><div><dt data-en="Role">Rol</dt><dd data-en="Design and development">Diseño y desarrollo</dd></div><div><dt data-en="Network">Red</dt><dd data-en="LAN for now">LAN hoy</dd></div><div><dt data-en="Output">Salidas</dt><dd data-en="Playable SVG">SVG jugable</dd></div><div><dt data-en="Status">Estado</dt><dd data-en="Piloting with players">Piloto con jugadores</dd></div></dl>
+    </header>
+    <figure class="lamina lamina--hero" data-lightbox="../assets/img/dnd-galeria-mapas@2x.webp"><img src="../assets/img/dnd-galeria-mapas.webp" srcset="../assets/img/dnd-galeria-mapas.webp 1400w, ../assets/img/dnd-galeria-mapas@2x.webp 2400w"
+       sizes="(max-width: 900px) 100vw, 1200px" width="1400" height="875" decoding="async" style="view-transition-name:fig-mesa"
+       alt="Mapa de mazmorra generado proceduralmente: la Cripta de los Ahogados, con catorce salas etiquetadas, agua, mobiliario y tabla de medidas." data-en-alt="A procedurally generated dungeon map: the Crypt of the Drowned, with fourteen labelled rooms, water, furniture and a table of measurements.">
+      <figcaption data-en="A dungeon out of the real pipeline. BSP partitioning carves the rooms; the table sets the size asked for against the size actually carved.">Mazmorra generada por el pipeline real. El reparto BSP talla las salas; la tabla contrasta el tamaño pedido con el tallado.</figcaption>
+    </figure>
+    <section class="bloque bloque--dos">
+      <div class="revelar"><h2 data-en="What it is">Qué es</h2><p data-en="A table tool for D&amp;amp;D 5e built around one specific game on the local network: character sheets kept in sync, a tactical board, an ambience jukebox and two AI generators. All of it local — no accounts, no cloud, no telemetry.">Herramienta de mesa para D&amp;D 5e pensada para una partida concreta en red local: hojas de personaje sincronizadas, tablero táctico, jukebox de ambiente y dos generadores con IA. Todo local — sin cuentas, sin nube, sin telemetría.</p><p data-en="The maps are not generated images: they are SVG drawn by the code itself, from a structured script the model writes. The design rule is that tactical readability wins — the grid stays in the background, the playable floor stands out, and decoration never covers a room name or a token.">Los mapas no son imágenes generadas: son SVG dibujados por el propio código a partir de un guion estructurado que produce el modelo. El criterio de diseño es que gane la lectura táctica — la rejilla queda de fondo, el suelo jugable destaca y la decoración nunca tapa el nombre de la sala ni las fichas.</p><p data-en="Being local today is a decision, not a limitation. The first real test is my own campaign, with the players around the table, and that constraint is what sets the bar: zero friction to get in, and local-network latency. If the pilot holds up, the next step is a hosted version for tables other than mine.">Que hoy sea local es una decisión, no un límite. La primera prueba de verdad es mi propia partida, con los jugadores alrededor de la mesa, y esa restricción es la que fija el listón: cero fricción para entrar y latencia de red local. Si el piloto aguanta, el siguiente paso es una versión hospedada para mesas de fuera.</p></div>
+      <aside class="medidores revelar"><h2 data-en="By the numbers">En cifras</h2>
+        <div class="medidor" style="--v:0.7"><span data-en="Rooms per dungeon">Salas por mazmorra</span><b data-en="14">14</b><i></i></div>
+        <div class="medidor" style="--v:0.85"><span data-en="Character sheet tabs">Pestañas de hoja</span><b data-en="11">11</b><i></i></div>
+        <div class="medidor" style="--v:0"><span data-en="Accounts required">Cuentas necesarias</span><b data-en="0">0</b><i></i></div>
+        <div class="medidor" style="--v:1"><span data-en="Sync latency">Latencia de sincronía</span><b data-en="LAN">LAN</b><i></i></div>
+      </aside>
+    </section>
+    <section class="bloque revelar"><h2 data-en="How it is built">Cómo está hecho</h2>
+      <ol class="claves"><li data-en="<b>Tactical board</b>with fog of war, initiative order and area templates."><b>Tablero táctico</b>con niebla de guerra, iniciativa y plantillas de área.</li><li data-en="<b>Procedural dungeon generation</b>by BSP partitioning, rendered as SVG."><b>Generación procedural de mazmorras</b>por reparto BSP, renderizadas en SVG.</li><li data-en="<b>Vision model</b>that pulls a playable map out of a photograph of a rulebook."><b>Visión por modelo</b>extrae un mapa jugable desde la foto de un manual.</li><li data-en="<b>RAG over the official rulebooks</b>to keep the campaign consistent from session to session."><b>RAG sobre los manuales oficiales</b>para mantener la continuidad de la campaña.</li><li data-en="<b>Real-time sync</b>over WebSocket between the DM, the players and the shared screen."><b>Sincronía en tiempo real</b>por WebSocket entre máster, jugadores y pantalla compartida.</li><li data-en="<b>Shared screen by QR</b>for the tablet that sits in the middle of the table."><b>Pantalla compartida por QR</b>para el tablet que va en el centro de la mesa.</li></ol>
+      <ul class="stack"><li>Next.js 14</li><li>TypeScript</li><li>SQLite</li><li>WebSocket</li><li>Ollama</li><li>Qwen2.5-VL</li><li>Framer Motion</li><li>Playwright</li></ul>
+    </section>
+    <section class="bloque"><h2 class="revelar" data-en="Gallery">Galería</h2>
+      <div class="mosaico">
+        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-tablero@2x.webp"><img src="../assets/img/dnd-tablero.webp" srcset="../assets/img/dnd-tablero.webp 1400w, ../assets/img/dnd-tablero@2x.webp 2400w"
+       sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async"
+       alt="Tablero táctico del máster con el mapa del Castillo de Thalor, fichas de personaje y controles de combate." data-en-alt="The dungeon master's tactical board with the map of Thalor Castle, character tokens and combat controls.">
+          <figcaption data-en="The DM's board, mid-game.">Tablero del máster, en partida.</figcaption></figure>
+        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-previsualizacion-mapas@2x.webp"><img src="../assets/img/dnd-previsualizacion-mapas.webp" srcset="../assets/img/dnd-previsualizacion-mapas.webp 1400w, ../assets/img/dnd-previsualizacion-mapas@2x.webp 2400w"
+       sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async"
+       alt="Previsualización del componente de mapa con leyenda de mobiliario: mesa, cofre, barril, estantería, altar, columna." data-en-alt="Preview of the map component with its furniture legend: table, chest, barrel, shelf, altar, column.">
+          <figcaption data-en="The render, with its legend.">El render, con su leyenda.</figcaption></figure>
+        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-master@2x.webp"><img src="../assets/img/dnd-master.webp" srcset="../assets/img/dnd-master.webp 1400w, ../assets/img/dnd-master@2x.webp 2400w"
+       sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async"
+       alt="Panel del máster listando campañas como Crisis en la Casa Noble o El Pantano Olvidado." data-en-alt="The dungeon master panel listing campaigns such as Crisis at the Noble House or The Forgotten Swamp.">
+          <figcaption data-en="The dungeon master's panel.">Panel del máster.</figcaption></figure>
+        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-personaje@2x.webp"><img src="../assets/img/dnd-personaje.webp" srcset="../assets/img/dnd-personaje.webp 1400w, ../assets/img/dnd-personaje@2x.webp 2400w"
+       sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async"
+       alt="Hoja de personaje con pestañas de general, características, combate, competencias, equipo, ataques y conjuros." data-en-alt="A character sheet with tabs for general, ability scores, combat, proficiencies, equipment, attacks and spells.">
+          <figcaption data-en="The character sheet, across eleven tabs.">Hoja de personaje, en once pestañas.</figcaption></figure>
+        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-mapas@2x.webp"><img src="../assets/img/dnd-mapas.webp" srcset="../assets/img/dnd-mapas.webp 1400w, ../assets/img/dnd-mapas@2x.webp 2400w"
+       sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async"
+       alt="Lista de mapas de la campaña con opciones de regenerar, abrir y hacer mapa activo." data-en-alt="The list of campaign maps, with options to regenerate, open, and set as the active map.">
+          <figcaption data-en="The maps of the campaign.">Mapas de la campaña.</figcaption></figure>
+        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-home@2x.webp"><img src="../assets/img/dnd-home.webp" srcset="../assets/img/dnd-home.webp 1400w, ../assets/img/dnd-home@2x.webp 2400w"
+       sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async"
+       alt="Menú principal de la mesa con tres tarjetas: crear personaje, dungeon master y unirse a la partida." data-en-alt="The main menu of the table with three cards: create a character, dungeon master, and join the game.">
+          <figcaption data-en="Three ways in.">Tres puertas de entrada.</figcaption></figure>
+      </div>
+    </section>
+    <nav class="siguiente revelar" style="--c:#ff7a2f">
+      <a href="prometeo.html"><span class="meta" data-en="Next project">Siguiente proyecto</span><b data-en="Prometeo">Prometeo</b>
+        <img src="../assets/img/prometeo-inicio.webp" srcset="../assets/img/prometeo-inicio.webp 1400w, ../assets/img/prometeo-inicio@2x.webp 2400w"
+       sizes="40vw" width="1400" height="875" loading="lazy" decoding="async" style="view-transition-name:fig-prometeo"
+       alt="Interfaz de PROMETEO: en el centro un núcleo 3D con forma de diamante facetado naranja, partido en placas separadas con textura de circuito, rodeado de tarjetas de telemetría y con paneles laterales de modos, agentes, memoria y herramientas." data-en-alt="The PROMETEO interface: at the center, a 3D core shaped like a faceted orange diamond, split into separate plates with a circuit texture, ringed by telemetry cards, with side panels for modes, agents, memory and tools."></a>
+    </nav>
+  </article>
+</main>
+
+<footer class="contacto" id="contacto">
+  <p class="contacto__intro revelar" data-en="Shall we talk?">¿Hablamos?</p>
+  <a class="contacto__correo revelar" href="mailto:jorgevalemarcos@gmail.com">jorgevalemarcos@gmail.com</a>
+  <ul class="contacto__lista revelar">
+    <li><span data-en="Phone">Teléfono</span><a href="tel:+34618917179">+34 618 917 179</a></li>
+    <li><span data-en="Location">Ubicación</span>Valdemoro, Madrid</li>
+    <li><span data-en="Full name">Nombre completo</span>Jorge Valero Marcos</li>
+  </ul>
+  <p class="revelar"><a class="cv cv--contacto" href="../assets/cv/CV_Jorge_Valero.pdf" data-en-href="../assets/cv/CV_Jorge_Valero_EN.pdf" download
+     aria-label="Descargar el CV de Jorge Valero en PDF" data-en-aria="Download the CV of Jorge Valero as a PDF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6.5 10.5 12 16l5.5-5.5M4 20h16"/></svg><span data-en="Download CV">Descargar CV</span></a></p>
+  <p class="contacto__pie" data-en="Screenshots taken from the real applications while running. They are not mockups.">Capturas tomadas de las aplicaciones reales en ejecución, no son maquetas.</p>
+</footer>
+<div class="lupa" id="lupa" role="dialog" aria-modal="true" aria-label="Captura ampliada" data-en-aria="Enlarged screenshot" hidden>
+  <button class="lupa__cerrar" type="button" aria-label="Cerrar" data-en-aria="Close">&times;</button>
+  <img class="lupa__img" src="" alt="">
+</div>
+<script>
+var T = {"es":{"titulo":"Mesa de D&D — Jorge Valero","descripcion":"Rol en red local. Una mesa de rol entera en red local. Sin cuentas, sin cuotas.","ampliar":"Ampliar captura","boton":"English","botonEtiqueta":"Read this portfolio in English"},"en":{"titulo":"D&D Table — Jorge Valero","descripcion":"Role-playing over LAN. A whole role-playing table on the local network. No accounts, no subscriptions.","ampliar":"Enlarge screenshot","boton":"Español","botonEtiqueta":"Ver este portfolio en español"}};
+/* Cambio de idioma.
+
+   Va incrustado en el HTML, no en main.js, y por un motivo concreto: si
+   viniera de un fichero aparte habría un viaje de red por medio y la página
+   podría llegar a pintarse en español antes de traducirse. Incrustado corre en
+   cuanto el navegador termina de leer el documento, antes del primer pintado.
+
+   El texto inglés viaja en atributos del propio marcado —data-en para el
+   contenido, data-en-alt para las descripciones de las capturas, data-en-aria
+   para las etiquetas de accesibilidad y data-en-href para el CV, que no es una
+   traducción sino otro fichero— así que aquí no hay diccionario que
+   mantener: sólo el intercambio. Lo único que se lleva suelto es T, que
+   publicar.mjs escribe justo encima con lo que no cuelga de ningún elemento
+   (el título del documento, la descripción y el propio botón).
+
+   El español no se guarda en ningún sitio: es lo que ya está escrito en el
+   HTML, y se recupera de ahí la primera vez que se traduce. */
+
+(function () {
+  'use strict';
+
+  var raiz = document.documentElement;
+  var boton = document.getElementById('idioma');
+  if (!boton) return;
+
+  var guardado = null;
+  try { guardado = localStorage.getItem('idioma'); } catch (e) { /* modo privado */ }
+
+  // Sin preferencia guardada manda el navegador, y el criterio es asimétrico a
+  // propósito: sólo entra en español quien lo tiene configurado en español.
+  // Cualquier otro idioma —francés, alemán, lo que sea— entra en inglés, que
+  // es lo que de verdad puede leer.
+  var actual = (guardado === 'es' || guardado === 'en')
+    ? guardado
+    : (String(navigator.language || 'es').toLowerCase().indexOf('es') === 0 ? 'es' : 'en');
+
+  function aplicar(idioma) {
+    var otro = idioma === 'es' ? 'en' : 'es';
+
+    raiz.lang = idioma;
+    raiz.setAttribute('data-idioma', idioma);
+
+    // dataset[idioma] resuelve a data-es o data-en según toque. El español se
+    // captura del propio marcado la primera vez y ya se queda guardado.
+    Array.prototype.forEach.call(document.querySelectorAll('[data-en]'), function (el) {
+      if (el.dataset.es == null) el.dataset.es = el.innerHTML;
+      el.innerHTML = el.dataset[idioma];
+    });
+
+    Array.prototype.forEach.call(document.querySelectorAll('[data-en-alt]'), function (el) {
+      if (el.dataset.esAlt == null) el.dataset.esAlt = el.alt;
+      el.alt = idioma === 'en' ? el.dataset.enAlt : el.dataset.esAlt;
+    });
+
+    // El CV son dos ficheros distintos, no un texto traducido: lo que cambia
+    // es el destino del enlace, no su contenido.
+    Array.prototype.forEach.call(document.querySelectorAll('[data-en-href]'), function (el) {
+      if (el.dataset.esHref == null) el.dataset.esHref = el.getAttribute('href');
+      el.setAttribute('href', idioma === 'en' ? el.dataset.enHref : el.dataset.esHref);
+    });
+
+    Array.prototype.forEach.call(document.querySelectorAll('[data-en-aria]'), function (el) {
+      if (el.dataset.esAria == null) el.dataset.esAria = el.getAttribute('aria-label') || '';
+      el.setAttribute('aria-label', idioma === 'en' ? el.dataset.enAria : el.dataset.esAria);
+    });
+
+    // Las capturas reciben su etiqueta desde main.js, que corre después de
+    // este script en la primera carga pero no en los cambios posteriores. Se
+    // reescriben aquí para cubrir el segundo caso.
+    Array.prototype.forEach.call(document.querySelectorAll('[data-lightbox]'), function (f) {
+      f.setAttribute('aria-label', T[idioma].ampliar);
+    });
+
+    document.title = T[idioma].titulo;
+    var descripcion = document.querySelector('meta[name="description"]');
+    if (descripcion) descripcion.setAttribute('content', T[idioma].descripcion);
+
+    // El botón nombra el idioma al que lleva, no el que estás viendo, y se
+    // marca con ese idioma para que un lector de pantalla lo pronuncie bien.
+    boton.textContent = T[idioma].boton;
+    boton.setAttribute('aria-label', T[idioma].botonEtiqueta);
+    boton.lang = otro;
+  }
+
+  boton.hidden = false;
+  aplicar(actual);
+
+  boton.addEventListener('click', function () {
+    actual = actual === 'es' ? 'en' : 'es';
+    try { localStorage.setItem('idioma', actual); } catch (e) { /* modo privado */ }
+    aplicar(actual);
+  });
+})();
+</script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

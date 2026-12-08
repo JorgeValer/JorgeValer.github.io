@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iterum — Jorge Valero</title>
+<meta name="description" content="Gestión de proyectos con IA. Del PDF del cliente a un plan de proyecto completo.">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e8e6e1'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%2315161a' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="../assets/fonts/fuentes.css">
+<link rel="stylesheet" href="../assets/css/estilo.css">
+</head>
+<body class="pag-proyecto" data-base="../">
+<a class="saltar" href="#contenido" data-en="Skip to the work">Saltar al trabajo</a>
+
+<header class="barra">
+  <a class="barra__marca" href="../index.html">Jorge Valero</a>
+  <nav class="barra__nav">
+    <a href="../index.html#trabajo"><span data-en="Work">Trabajo</span></a>
+    <a href="../index.html#perfil"><span data-en="Profile">Perfil</span></a>
+    <a href="../index.html#contacto"><span data-en="Contact">Contacto</span></a>
+  </nav>
+  <a class="cv cv--barra" href="../assets/cv/CV_Jorge_Valero.pdf" data-en-href="../assets/cv/CV_Jorge_Valero_EN.pdf" download
+     aria-label="Descargar el CV de Jorge Valero en PDF" data-en-aria="Download the CV of Jorge Valero as a PDF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6.5 10.5 12 16l5.5-5.5M4 20h16"/></svg><span data-en="Download CV">Descargar CV</span></a>
+  <button class="idioma" id="idioma" type="button" lang="en" aria-label="Read this portfolio in English" hidden>English</button>
+</header>
+<main id="contenido">
+
+  <article class="proyecto" style="--c:#5c9bff">
+    <header class="proyecto__cab">
+      <a class="volver linea" href="../index.html#trabajo" style="--d:0ms"><span data-en="← All work">← Todo el trabajo</span></a>
+      <p class="meta linea" style="--d:60ms">Fig. 03 · <span data-en="AI project management">Gestión de proyectos con IA</span></p>
+      <h1 class="proyecto__nombre"><span class="mascara"><span style="--d:120ms" data-en="Iterum">Iterum</span></span></h1>
+      
+      <p class="proyecto__lema linea" style="--d:240ms" data-en="From the client's PDF to a full <em>project plan</em>.">Del PDF del cliente a un <em>plan de proyecto</em> completo.</p>
+      <dl class="spec linea" style="--d:320ms"><div><dt data-en="Year">Año</dt><dd data-en="2025 — 2026">2025 — 2026</dd></div><div><dt data-en="Role">Rol</dt><dd data-en="Final-year project">Proyecto de fin de grado</dd></div><div><dt data-en="Surfaces">Superficies</dt><dd data-en="App + portal">App + portal</dd></div><div><dt data-en="Roles">Roles</dt><dd data-en="3 (RBAC)">3 (RBAC)</dd></div><div><dt data-en="Status">Estado</dt><dd data-en="In delivery">En entrega</dd></div></dl>
+    </header>
+    <figure class="lamina lamina--hero" data-lightbox="../assets/img/iterum-app-dashboard@2x.webp"><img src="../assets/img/iterum-app-dashboard.webp" srcset="../assets/img/iterum-app-dashboard.webp 1400w, ../assets/img/iterum-app-dashboard@2x.webp 2400w"
+       sizes="(max-width: 900px) 100vw, 1200px" width="1400" height="875" decoding="async" style="view-transition-name:fig-iterum"
+       alt="Aplicación de escritorio de ITERUM: contadores de proyectos activos, en riesgo y completados, aviso de proyecto fuera de plazo y tarjetas de proyectos recientes con su progreso." data-en-alt="The ITERUM desktop application: counters for active, at-risk and completed projects, a warning about a project past its deadline, and cards for recent projects with their progress.">
+      <figcaption data-en="The desktop app, the team's workstation: load by status, the project that has slipped past its deadline, and how far along each one is.">La app de escritorio, el puesto de trabajo del equipo: carga por estado, el proyecto que se ha salido de plazo y el progreso de cada uno.</figcaption>
+    </figure>
+    <section class="bloque bloque--dos">
+      <div class="revelar"><h2 data-en="What it is">Qué es</h2><p data-en="A project management system for small development teams, and my final-year project. The administrator uploads the PDF or DOCX the client sent over, and an LLM turns it into tasks, a SWOT analysis, milestones and an executive summary.">Sistema de gestión de proyectos para equipos pequeños de desarrollo, y el proyecto de fin de grado. El administrador sube el PDF o DOCX que le manda el cliente y un LLM lo convierte en tareas, análisis DAFO, hitos y resumen ejecutivo.</p><p data-en="The dates are not guesswork: tasks are sorted topologically by their dependencies, and the estimates fall out of that order. A daily cron job catches the delays, propagates the slippage through the graph, and flags the project at risk as soon as a task runs past the delivery date.">Las fechas no se inventan: las tareas se ordenan topológicamente según sus dependencias y de ahí salen las estimaciones. Un cron diario detecta los retrasos, propaga el desplazamiento por el grafo y marca el proyecto en riesgo si alguna tarea se pasa de la fecha de entrega.</p></div>
+      <aside class="medidores revelar"><h2 data-en="By the numbers">En cifras</h2>
+        <div class="medidor" style="--v:0.5"><span data-en="Access roles">Roles de acceso</span><b data-en="3">3</b><i></i></div>
+        <div class="medidor" style="--v:0.7"><span data-en="JWT lifetime">Vigencia del JWT</span><b data-en="7 d">7 d</b><i></i></div>
+        <div class="medidor" style="--v:0.6"><span data-en="Client code">Código de cliente</span><b data-en="6 chars">6 car.</b><i></i></div>
+        <div class="medidor" style="--v:0.9"><span data-en="Cron sweep">Revisión del cron</span><b data-en="24 h">24 h</b><i></i></div>
+      </aside>
+    </section>
+    <section class="bloque revelar"><h2 data-en="How it is built">Cómo está hecho</h2>
+      <ol class="claves"><li data-en="<b>AI generation</b>from PDF or DOCX — tasks, SWOT, milestones and an executive summary."><b>Generación por IA</b>desde PDF/DOCX — tareas, DAFO, hitos y resumen ejecutivo.</li><li data-en="<b>Topological ordering</b>of dependencies, to work out the dates of every task."><b>Orden topológico</b>de dependencias para calcular las fechas de cada tarea.</li><li data-en="<b>Daily scheduler</b>that catches delays and propagates them through the dependency graph."><b>Scheduler diario</b>que detecta retrasos y los propaga por el grafo de dependencias.</li><li data-en="<b>Client access by QR</b>with a 6-character code that leaves out ambiguous characters."><b>Acceso de cliente por QR</b>con código de 6 caracteres sin caracteres ambiguos.</li><li data-en="<b>RBAC across three roles</b>admin, employee and client, on a 7-day JWT."><b>RBAC en tres roles</b>admin, empleado y cliente, con JWT de 7 días.</li><li data-en="<b>Native desktop app</b>in React Native for Windows, plus a web portal for the client."><b>App de escritorio nativa</b>en React Native for Windows, más portal web del cliente.</li></ol>
+      <ul class="stack"><li>React Native Windows</li><li>React</li><li>Vite</li><li>Tailwind</li><li>Express</li><li>MongoDB</li><li>JWT + RBAC</li><li>node-cron</li></ul>
+    </section>
+    <section class="bloque"><h2 class="revelar" data-en="Gallery">Galería</h2>
+      <div class="mosaico">
+        <figure class="lamina revelar" data-lightbox="../assets/img/iterum-app-proyectos@2x.webp"><img src="../assets/img/iterum-app-proyectos.webp" srcset="../assets/img/iterum-app-proyectos.webp 1400w, ../assets/img/iterum-app-proyectos@2x.webp 2400w"
+       sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async"
+       alt="Listado de proyectos de ITERUM agrupados en retrasados, activos e inactivos, cada uno con barra de progreso y días de retraso." data-en-alt="The ITERUM project list grouped into delayed, active and inactive, each with a progress bar and its days of delay.">
+          <figcaption data-en="Projects, sorted by what is on fire: the late ones on top.">Los proyectos, ordenados por lo que arde: retrasados arriba.</figcaption></figure>
+        <figure class="lamina revelar" data-lightbox="../assets/img/iterum-app-calendario@2x.webp"><img src="../assets/img/iterum-app-calendario.webp" srcset="../assets/img/iterum-app-calendario.webp 1400w, ../assets/img/iterum-app-calendario@2x.webp 2400w"
+       sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async"
+       alt="Calendario mensual de ITERUM con inicios y fines de tarea repartidos por días, y una lista lateral de próximos eventos." data-en-alt="The ITERUM monthly calendar with task starts and ends spread across the days, and a side list of upcoming events.">
+          <figcaption data-en="Calendar — task starts and ends, straight out of the dependency graph.">Calendario — inicios y fines de tarea salidos del grafo de dependencias.</figcaption></figure>
+        <figure class="lamina revelar" data-lightbox="../assets/img/iterum-proyecto@2x.webp"><img src="../assets/img/iterum-proyecto.webp" srcset="../assets/img/iterum-proyecto.webp 1400w, ../assets/img/iterum-proyecto@2x.webp 2400w"
+       sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async"
+       alt="Portal de cliente de ITERUM mostrando un proyecto al 33 % con el desglose de tareas por estado y los días de retraso." data-en-alt="The ITERUM client portal showing a project at 33% with its tasks broken down by status and the days of delay.">
+          <figcaption data-en="The other side: what the client sees, read-only.">La otra cara: lo que ve el cliente, en solo lectura.</figcaption></figure>
+        <figure class="lamina revelar" data-lightbox="../assets/img/iterum-acceso@2x.webp"><img src="../assets/img/iterum-acceso.webp" srcset="../assets/img/iterum-acceso.webp 1400w, ../assets/img/iterum-acceso@2x.webp 2400w"
+       sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async"
+       alt="Pantalla de acceso del portal de ITERUM pidiendo un código de seis caracteres." data-en-alt="The login screen of the ITERUM portal, asking for a six-character code.">
+          <figcaption data-en="The client way in — one code, zero friction.">Entrada del cliente — un código, cero fricción.</figcaption></figure>
+      </div>
+    </section>
+    <nav class="siguiente revelar" style="--c:#e8b33d">
+      <a href="mesa.html"><span class="meta" data-en="Next project">Siguiente proyecto</span><b data-en="D&amp;amp;D Table">Mesa de D&amp;D</b>
+        <img src="../assets/img/dnd-galeria-mapas.webp" srcset="../assets/img/dnd-galeria-mapas.webp 1400w, ../assets/img/dnd-galeria-mapas@2x.webp 2400w"
+       sizes="40vw" width="1400" height="875" loading="lazy" decoding="async" style="view-transition-name:fig-mesa"
+       alt="Mapa de mazmorra generado proceduralmente: la Cripta de los Ahogados, con catorce salas etiquetadas, agua, mobiliario y tabla de medidas." data-en-alt="A procedurally generated dungeon map: the Crypt of the Drowned, with fourteen labelled rooms, water, furniture and a table of measurements."></a>
+    </nav>
+  </article>
+</main>
+
+<footer class="contacto" id="contacto">
+  <p class="contacto__intro revelar" data-en="Shall we talk?">¿Hablamos?</p>
+  <a class="contacto__correo revelar" href="mailto:jorgevalemarcos@gmail.com">jorgevalemarcos@gmail.com</a>
+  <ul class="contacto__lista revelar">
+    <li><span data-en="Phone">Teléfono</span><a href="tel:+34618917179">+34 618 917 179</a></li>
+    <li><span data-en="Location">Ubicación</span>Valdemoro, Madrid</li>
+    <li><span data-en="Full name">Nombre completo</span>Jorge Valero Marcos</li>
+  </ul>
+  <p class="revelar"><a class="cv cv--contacto" href="../assets/cv/CV_Jorge_Valero.pdf" data-en-href="../assets/cv/CV_Jorge_Valero_EN.pdf" download
+     aria-label="Descargar el CV de Jorge Valero en PDF" data-en-aria="Download the CV of Jorge Valero as a PDF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M6.5 10.5 12 16l5.5-5.5M4 20h16"/></svg><span data-en="Download CV">Descargar CV</span></a></p>
+  <p class="contacto__pie" data-en="Screenshots taken from the real applications while running. They are not mockups.">Capturas tomadas de las aplicaciones reales en ejecución, no son maquetas.</p>
+</footer>
+<div class="lupa" id="lupa" role="dialog" aria-modal="true" aria-label="Captura ampliada" data-en-aria="Enlarged screenshot" hidden>
+  <button class="lupa__cerrar" type="button" aria-label="Cerrar" data-en-aria="Close">&times;</button>
+  <img class="lupa__img" src="" alt="">
+</div>
+<script>
+var T = {"es":{"titulo":"Iterum — Jorge Valero","descripcion":"Gestión de proyectos con IA. Del PDF del cliente a un plan de proyecto completo.","ampliar":"Ampliar captura","boton":"English","botonEtiqueta":"Read this portfolio in English"},"en":{"titulo":"Iterum — Jorge Valero","descripcion":"AI project management. From the client's PDF to a full project plan.","ampliar":"Enlarge screenshot","boton":"Español","botonEtiqueta":"Ver este portfolio en español"}};
+/* Cambio de idioma.
+
+   Va incrustado en el HTML, no en main.js, y por un motivo concreto: si
+   viniera de un fichero aparte habría un viaje de red por medio y la página
+   podría llegar a pintarse en español antes de traducirse. Incrustado corre en
+   cuanto el navegador termina de leer el documento, antes del primer pintado.
+
+   El texto inglés viaja en atributos del propio marcado —data-en para el
+   contenido, data-en-alt para las descripciones de las capturas, data-en-aria
+   para las etiquetas de accesibilidad y data-en-href para el CV, que no es una
+   traducción sino otro fichero— así que aquí no hay diccionario que
+   mantener: sólo el intercambio. Lo único que se lleva suelto es T, que
+   publicar.mjs escribe justo encima con lo que no cuelga de ningún elemento
+   (el título del documento, la descripción y el propio botón).
+
+   El español no se guarda en ningún sitio: es lo que ya está escrito en el
+   HTML, y se recupera de ahí la primera vez que se traduce. */
+
+(function () {
+  'use strict';
+
+  var raiz = document.documentElement;
+  var boton = document.getElementById('idioma');
+  if (!boton) return;
+
+  var guardado = null;
+  try { guardado = localStorage.getItem('idioma'); } catch (e) { /* modo privado */ }
+
+  // Sin preferencia guardada manda el navegador, y el criterio es asimétrico a
+  // propósito: sólo entra en español quien lo tiene configurado en español.
+  // Cualquier otro idioma —francés, alemán, lo que sea— entra en inglés, que
+  // es lo que de verdad puede leer.
+  var actual = (guardado === 'es' || guardado === 'en')
+    ? guardado
+    : (String(navigator.language || 'es').toLowerCase().indexOf('es') === 0 ? 'es' : 'en');
+
+  function aplicar(idioma) {
+    var otro = idioma === 'es' ? 'en' : 'es';
+
+    raiz.lang = idioma;
+    raiz.setAttribute('data-idioma', idioma);
+
+    // dataset[idioma] resuelve a data-es o data-en según toque. El español se
+    // captura del propio marcado la primera vez y ya se queda guardado.
+    Array.prototype.forEach.call(document.querySelectorAll('[data-en]'), function (el) {
+      if (el.dataset.es == null) el.dataset.es = el.innerHTML;
+      el.innerHTML = el.dataset[idioma];
+    });
+
+    Array.prototype.forEach.call(document.querySelectorAll('[data-en-alt]'), function (el) {
+      if (el.dataset.esAlt == null) el.dataset.esAlt = el.alt;
+      el.alt = idioma === 'en' ? el.dataset.enAlt : el.dataset.esAlt;
+    });
+
+    // El CV son dos ficheros distintos, no un texto traducido: lo que cambia
+    // es el destino del enlace, no su contenido.
+    Array.prototype.forEach.call(document.querySelectorAll('[data-en-href]'), function (el) {
+      if (el.dataset.esHref == null) el.dataset.esHref = el.getAttribute('href');
+      el.setAttribute('href', idioma === 'en' ? el.dataset.enHref : el.dataset.esHref);
+    });
+
+    Array.prototype.forEach.call(document.querySelectorAll('[data-en-aria]'), function (el) {
+      if (el.dataset.esAria == null) el.dataset.esAria = el.getAttribute('aria-label') || '';
+      el.setAttribute('aria-label', idioma === 'en' ? el.dataset.enAria : el.dataset.esAria);
+    });
+
+    // Las capturas reciben su etiqueta desde main.js, que corre después de
+    // este script en la primera carga pero no en los cambios posteriores. Se
+    // reescriben aquí para cubrir el segundo caso.
+    Array.prototype.forEach.call(document.querySelectorAll('[data-lightbox]'), function (f) {
+      f.setAttribute('aria-label', T[idioma].ampliar);
+    });
+
+    document.title = T[idioma].titulo;
+    var descripcion = document.querySelector('meta[name="description"]');
+    if (descripcion) descripcion.setAttribute('content', T[idioma].descripcion);
+
+    // El botón nombra el idioma al que lleva, no el que estás viendo, y se
+    // marca con ese idioma para que un lector de pantalla lo pronuncie bien.
+    boton.textContent = T[idioma].boton;
+    boton.setAttribute('aria-label', T[idioma].botonEtiqueta);
+    boton.lang = otro;
+  }
+
+  boton.hidden = false;
+  aplicar(actual);
+
+  boton.addEventListener('click', function () {
+    actual = actual === 'es' ? 'en' : 'es';
+    try { localStorage.setItem('idioma', actual); } catch (e) { /* modo privado */ }
+    aplicar(actual);
+  });
+})();
+</script>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
