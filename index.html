@@ -5,13 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jorge Valero — Ingeniero de Software</title>
 <meta name="description" content="Portfolio de Jorge Valero Marcos, ingeniero de software especializado en datos e inteligencia artificial. Cuatro proyectos: PROMETEO, NEXUS, ITERUM y Mesa de D&amp;D.">
-<meta name="color-scheme" content="light">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e8e6e1'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%2315161a' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0f12'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23ebe7df' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="assets/fonts/fuentes.css">
 <link rel="stylesheet" href="assets/css/estilo.css">
 </head>
 <body class="inicio" data-base="">
+<div class="foco" aria-hidden="true"></div>
+<div class="progreso" aria-hidden="true"></div>
 <a class="saltar" href="#contenido" data-en="Skip to the work">Saltar al trabajo</a>
 
 <header class="barra">
@@ -30,7 +32,7 @@
   <section class="portada">
     <div class="portada__texto">
       <p class="meta linea" style="--d:0ms" data-en="Software engineer · Valdemoro, Madrid">Ingeniero de software · Valdemoro, Madrid</p>
-      <h1 class="portada__nombre"><span class="mascara"><span style="--d:100ms">Jorge</span></span><span class="mascara"><span style="--d:200ms">Valero</span></span></h1>
+      <h1 class="portada__nombre" aria-label="Jorge Valero"><span class="mascara" aria-hidden="true"><span><span class="letra" style="--i:0">J</span><span class="letra" style="--i:1">o</span><span class="letra" style="--i:2">r</span><span class="letra" style="--i:3">g</span><span class="letra" style="--i:4">e</span></span></span><span class="mascara" aria-hidden="true"><span><span class="letra" style="--i:5">V</span><span class="letra" style="--i:6">a</span><span class="letra" style="--i:7">l</span><span class="letra" style="--i:8">e</span><span class="letra" style="--i:9">r</span><span class="letra" style="--i:10">o</span></span></span></h1>
       <p class="portada__pitch linea" style="--d:320ms" data-en="Focused on <em>data and artificial intelligence</em>. I build systems that run end to end on your own hardware: voice assistants, agent orchestrators and generators driven by models I train myself. Four of them are below, with screenshots of the real applications running.">Especializado en <em>datos e inteligencia artificial</em>. Construyo sistemas que corren enteros en local: asistentes de voz, orquestadores de agentes y generadores con modelos propios. Cuatro de ellos están más abajo, con capturas de las aplicaciones reales funcionando.</p>
       <ul class="cifras linea" style="--d:440ms">
         <li><b>4</b><span data-en="projects">proyectos</span></li>
@@ -43,19 +45,22 @@
     </div>
     <figure class="lamina lamina--cerebro linea" style="--d:200ms">
       <canvas id="cerebro" aria-hidden="true"></canvas>
+      <div class="barrido" aria-hidden="true"></div>
       <figcaption><b data-en="PROMETEO BRAIN, live">PROMETEO BRAIN, en vivo</b><span id="cerebro-lectura">2.400 nodos del grafo real, sin etiquetas. Mueve el ratón.</span></figcaption>
     </figure>
   </section>
 
+  <div class="cinta" aria-hidden="true"><div class="cinta__pista"><span>Python</span><span>Ollama</span><span>Whisper</span><span>ChromaDB</span><span>Piper TTS</span><span>aiohttp</span><span>MCP</span><span>Docker</span><span>TRELLIS</span><span>Three.js</span><span>Oracle Cloud</span><span>Node 20</span><span>Express</span><span>MongoDB</span><span>React 18</span><span>Vite</span><span>JWT</span><span>OpenRouter</span><span>React Native Windows</span><span>React</span><span>Tailwind</span><span>JWT + RBAC</span><span>node-cron</span><span>Next.js 14</span><span>TypeScript</span><span>SQLite</span><span>WebSocket</span><span>Qwen2.5-VL</span><span>Framer Motion</span><span>Playwright</span><span>Python</span><span>Ollama</span><span>Whisper</span><span>ChromaDB</span><span>Piper TTS</span><span>aiohttp</span><span>MCP</span><span>Docker</span><span>TRELLIS</span><span>Three.js</span><span>Oracle Cloud</span><span>Node 20</span><span>Express</span><span>MongoDB</span><span>React 18</span><span>Vite</span><span>JWT</span><span>OpenRouter</span><span>React Native Windows</span><span>React</span><span>Tailwind</span><span>JWT + RBAC</span><span>node-cron</span><span>Next.js 14</span><span>TypeScript</span><span>SQLite</span><span>WebSocket</span><span>Qwen2.5-VL</span><span>Framer Motion</span><span>Playwright</span></div></div>
+
   <section class="trabajo" id="trabajo">
     <header class="seccion__cab revelar"><h2 data-en="Work">Trabajo</h2><p class="meta">04 <span data-en="projects · screenshots of the real applications">proyectos · capturas de las aplicaciones reales</span></p></header>
     <ol class="tarjetas">
-    <li class="tarjeta revelar" style="--c:#ff7a2f">
+    <li class="tarjeta revelar" style="--c:#ff7a2f;--n:0">
       <a href="trabajo/prometeo.html">
-        <figure class="tarjeta__fig lamina" data-ciclo="assets/img/prometeo-inicio.webp|assets/img/prometeo-modo-investigacion.webp|assets/img/prometeo-modo-entrenamiento.webp|assets/img/prometeo-modo-3d.webp">
-          <img src="assets/img/prometeo-inicio.webp" srcset="assets/img/prometeo-inicio.webp 1400w, assets/img/prometeo-inicio@2x.webp 2400w"
-       sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async" style="view-transition-name:fig-prometeo"
-       alt="Interfaz de PROMETEO: en el centro un núcleo 3D con forma de diamante facetado naranja, partido en placas separadas con textura de circuito, rodeado de tarjetas de telemetría y con paneles laterales de modos, agentes, memoria y herramientas." data-en-alt="The PROMETEO interface: at the center, a 3D core shaped like a faceted orange diamond, split into separate plates with a circuit texture, ringed by telemetry cards, with side panels for modes, agents, memory and tools.">
+        <figure class="tarjeta__fig lamina" data-ciclo="assets/img/prometeo-escenario.webp|assets/img/prometeo-escenario-codigo.webp|assets/img/prometeo-escenario-sistema.webp|assets/img/prometeo-taller.webp">
+          <img src="assets/img/prometeo-escenario.webp" srcset="assets/img/prometeo-escenario.webp 1400w, assets/img/prometeo-escenario@2x.webp 1568w"
+       sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="603" loading="lazy" decoding="async" style="view-transition-name:fig-prometeo"
+       alt="El Escenario de PROMETEO: el núcleo de circuito naranja flota sobre su base, con una galaxia al fondo, las conversaciones a la izquierda y la barra de modos abajo." data-en-alt="The PROMETEO Stage: the orange circuit core floats above its base, with a galaxy behind it, conversations on the left and the mode bar along the bottom.">
         </figure>
         <div class="tarjeta__pie">
           <span class="meta">Fig. 01</span>
@@ -66,7 +71,7 @@
         </div>
       </a>
     </li>
-    <li class="tarjeta revelar" style="--c:#a97bff">
+    <li class="tarjeta revelar" style="--c:#a97bff;--n:1">
       <a href="trabajo/nexus.html">
         <figure class="tarjeta__fig lamina" data-ciclo="assets/img/nexus-proyecto.webp|assets/img/nexus-acceso.webp|assets/img/nexus-salud.webp|assets/img/nexus-registros.webp">
           <img src="assets/img/nexus-proyecto.webp" srcset="assets/img/nexus-proyecto.webp 1400w, assets/img/nexus-proyecto@2x.webp 2400w"
@@ -82,10 +87,10 @@
         </div>
       </a>
     </li>
-    <li class="tarjeta revelar" style="--c:#5c9bff">
+    <li class="tarjeta revelar" style="--c:#5c9bff;--n:0">
       <a href="trabajo/iterum.html">
         <figure class="tarjeta__fig lamina" data-ciclo="assets/img/iterum-app-dashboard.webp|assets/img/iterum-app-proyectos.webp|assets/img/iterum-app-calendario.webp|assets/img/iterum-proyecto.webp">
-          <img src="assets/img/iterum-app-dashboard.webp" srcset="assets/img/iterum-app-dashboard.webp 1400w, assets/img/iterum-app-dashboard@2x.webp 2400w"
+          <img src="assets/img/iterum-app-dashboard.webp" srcset="assets/img/iterum-app-dashboard.webp 1400w, assets/img/iterum-app-dashboard@2x.webp 1550w"
        sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async" style="view-transition-name:fig-iterum"
        alt="Aplicación de escritorio de ITERUM: contadores de proyectos activos, en riesgo y completados, aviso de proyecto fuera de plazo y tarjetas de proyectos recientes con su progreso." data-en-alt="The ITERUM desktop application: counters for active, at-risk and completed projects, a warning about a project past its deadline, and cards for recent projects with their progress.">
         </figure>
@@ -98,7 +103,7 @@
         </div>
       </a>
     </li>
-    <li class="tarjeta revelar" style="--c:#e8b33d">
+    <li class="tarjeta revelar" style="--c:#e8b33d;--n:1">
       <a href="trabajo/mesa.html">
         <figure class="tarjeta__fig lamina" data-ciclo="assets/img/dnd-galeria-mapas.webp|assets/img/dnd-tablero.webp|assets/img/dnd-previsualizacion-mapas.webp|assets/img/dnd-master.webp">
           <img src="assets/img/dnd-galeria-mapas.webp" srcset="assets/img/dnd-galeria-mapas.webp 1400w, assets/img/dnd-galeria-mapas@2x.webp 2400w"

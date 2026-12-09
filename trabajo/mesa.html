@@ -5,13 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mesa de D&D — Jorge Valero</title>
 <meta name="description" content="Rol en red local. Una mesa de rol entera en red local. Sin cuentas, sin cuotas.">
-<meta name="color-scheme" content="light">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e8e6e1'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%2315161a' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0f12'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23ebe7df' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="../assets/fonts/fuentes.css">
 <link rel="stylesheet" href="../assets/css/estilo.css">
 </head>
 <body class="pag-proyecto" data-base="../">
+<div class="foco" aria-hidden="true"></div>
+<div class="progreso" aria-hidden="true"></div>
 <a class="saltar" href="#contenido" data-en="Skip to the work">Saltar al trabajo</a>
 
 <header class="barra">
@@ -36,9 +38,9 @@
       <p class="proyecto__lema linea" style="--d:240ms" data-en="A whole role-playing table on the local network. <em>No accounts, no subscriptions.</em>">Una mesa de rol entera en red local. <em>Sin cuentas, sin cuotas.</em></p>
       <dl class="spec linea" style="--d:320ms"><div><dt data-en="Year">Año</dt><dd data-en="2025 — present">2025 — hoy</dd></div><div><dt data-en="Role">Rol</dt><dd data-en="Design and development">Diseño y desarrollo</dd></div><div><dt data-en="Network">Red</dt><dd data-en="LAN for now">LAN hoy</dd></div><div><dt data-en="Output">Salidas</dt><dd data-en="Playable SVG">SVG jugable</dd></div><div><dt data-en="Status">Estado</dt><dd data-en="Piloting with players">Piloto con jugadores</dd></div></dl>
     </header>
-    <figure class="lamina lamina--hero" data-lightbox="../assets/img/dnd-galeria-mapas@2x.webp"><img src="../assets/img/dnd-galeria-mapas.webp" srcset="../assets/img/dnd-galeria-mapas.webp 1400w, ../assets/img/dnd-galeria-mapas@2x.webp 2400w"
+    <figure class="lamina lamina--hero" data-lightbox="../assets/img/dnd-galeria-mapas@2x.webp"><div class="marco"><img class="paralaje" src="../assets/img/dnd-galeria-mapas.webp" srcset="../assets/img/dnd-galeria-mapas.webp 1400w, ../assets/img/dnd-galeria-mapas@2x.webp 2400w"
        sizes="(max-width: 900px) 100vw, 1200px" width="1400" height="875" decoding="async" style="view-transition-name:fig-mesa"
-       alt="Mapa de mazmorra generado proceduralmente: la Cripta de los Ahogados, con catorce salas etiquetadas, agua, mobiliario y tabla de medidas." data-en-alt="A procedurally generated dungeon map: the Crypt of the Drowned, with fourteen labelled rooms, water, furniture and a table of measurements.">
+       alt="Mapa de mazmorra generado proceduralmente: la Cripta de los Ahogados, con catorce salas etiquetadas, agua, mobiliario y tabla de medidas." data-en-alt="A procedurally generated dungeon map: the Crypt of the Drowned, with fourteen labelled rooms, water, furniture and a table of measurements."></div>
       <figcaption data-en="A dungeon out of the real pipeline. BSP partitioning carves the rooms; the table sets the size asked for against the size actually carved.">Mazmorra generada por el pipeline real. El reparto BSP talla las salas; la tabla contrasta el tamaño pedido con el tallado.</figcaption>
     </figure>
     <section class="bloque bloque--dos">
@@ -56,37 +58,37 @@
     </section>
     <section class="bloque"><h2 class="revelar" data-en="Gallery">Galería</h2>
       <div class="mosaico">
-        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-tablero@2x.webp"><img src="../assets/img/dnd-tablero.webp" srcset="../assets/img/dnd-tablero.webp 1400w, ../assets/img/dnd-tablero@2x.webp 2400w"
+        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-tablero@2x.webp"><div class="marco"><img class="paralaje" src="../assets/img/dnd-tablero.webp" srcset="../assets/img/dnd-tablero.webp 1400w, ../assets/img/dnd-tablero@2x.webp 2400w"
        sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async"
-       alt="Tablero táctico del máster con el mapa del Castillo de Thalor, fichas de personaje y controles de combate." data-en-alt="The dungeon master's tactical board with the map of Thalor Castle, character tokens and combat controls.">
+       alt="Tablero táctico del máster con el mapa del Castillo de Thalor, fichas de personaje y controles de combate." data-en-alt="The dungeon master's tactical board with the map of Thalor Castle, character tokens and combat controls."></div>
           <figcaption data-en="The DM's board, mid-game.">Tablero del máster, en partida.</figcaption></figure>
-        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-previsualizacion-mapas@2x.webp"><img src="../assets/img/dnd-previsualizacion-mapas.webp" srcset="../assets/img/dnd-previsualizacion-mapas.webp 1400w, ../assets/img/dnd-previsualizacion-mapas@2x.webp 2400w"
+        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-previsualizacion-mapas@2x.webp"><div class="marco"><img class="paralaje" src="../assets/img/dnd-previsualizacion-mapas.webp" srcset="../assets/img/dnd-previsualizacion-mapas.webp 1400w, ../assets/img/dnd-previsualizacion-mapas@2x.webp 2400w"
        sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async"
-       alt="Previsualización del componente de mapa con leyenda de mobiliario: mesa, cofre, barril, estantería, altar, columna." data-en-alt="Preview of the map component with its furniture legend: table, chest, barrel, shelf, altar, column.">
+       alt="Previsualización del componente de mapa con leyenda de mobiliario: mesa, cofre, barril, estantería, altar, columna." data-en-alt="Preview of the map component with its furniture legend: table, chest, barrel, shelf, altar, column."></div>
           <figcaption data-en="The render, with its legend.">El render, con su leyenda.</figcaption></figure>
-        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-master@2x.webp"><img src="../assets/img/dnd-master.webp" srcset="../assets/img/dnd-master.webp 1400w, ../assets/img/dnd-master@2x.webp 2400w"
+        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-master@2x.webp"><div class="marco"><img class="paralaje" src="../assets/img/dnd-master.webp" srcset="../assets/img/dnd-master.webp 1400w, ../assets/img/dnd-master@2x.webp 2400w"
        sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async"
-       alt="Panel del máster listando campañas como Crisis en la Casa Noble o El Pantano Olvidado." data-en-alt="The dungeon master panel listing campaigns such as Crisis at the Noble House or The Forgotten Swamp.">
+       alt="Panel del máster listando campañas como Crisis en la Casa Noble o El Pantano Olvidado." data-en-alt="The dungeon master panel listing campaigns such as Crisis at the Noble House or The Forgotten Swamp."></div>
           <figcaption data-en="The dungeon master's panel.">Panel del máster.</figcaption></figure>
-        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-personaje@2x.webp"><img src="../assets/img/dnd-personaje.webp" srcset="../assets/img/dnd-personaje.webp 1400w, ../assets/img/dnd-personaje@2x.webp 2400w"
+        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-personaje@2x.webp"><div class="marco"><img class="paralaje" src="../assets/img/dnd-personaje.webp" srcset="../assets/img/dnd-personaje.webp 1400w, ../assets/img/dnd-personaje@2x.webp 2400w"
        sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async"
-       alt="Hoja de personaje con pestañas de general, características, combate, competencias, equipo, ataques y conjuros." data-en-alt="A character sheet with tabs for general, ability scores, combat, proficiencies, equipment, attacks and spells.">
+       alt="Hoja de personaje con pestañas de general, características, combate, competencias, equipo, ataques y conjuros." data-en-alt="A character sheet with tabs for general, ability scores, combat, proficiencies, equipment, attacks and spells."></div>
           <figcaption data-en="The character sheet, across eleven tabs.">Hoja de personaje, en once pestañas.</figcaption></figure>
-        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-mapas@2x.webp"><img src="../assets/img/dnd-mapas.webp" srcset="../assets/img/dnd-mapas.webp 1400w, ../assets/img/dnd-mapas@2x.webp 2400w"
+        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-mapas@2x.webp"><div class="marco"><img class="paralaje" src="../assets/img/dnd-mapas.webp" srcset="../assets/img/dnd-mapas.webp 1400w, ../assets/img/dnd-mapas@2x.webp 2400w"
        sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async"
-       alt="Lista de mapas de la campaña con opciones de regenerar, abrir y hacer mapa activo." data-en-alt="The list of campaign maps, with options to regenerate, open, and set as the active map.">
+       alt="Lista de mapas de la campaña con opciones de regenerar, abrir y hacer mapa activo." data-en-alt="The list of campaign maps, with options to regenerate, open, and set as the active map."></div>
           <figcaption data-en="The maps of the campaign.">Mapas de la campaña.</figcaption></figure>
-        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-home@2x.webp"><img src="../assets/img/dnd-home.webp" srcset="../assets/img/dnd-home.webp 1400w, ../assets/img/dnd-home@2x.webp 2400w"
+        <figure class="lamina revelar" data-lightbox="../assets/img/dnd-home@2x.webp"><div class="marco"><img class="paralaje" src="../assets/img/dnd-home.webp" srcset="../assets/img/dnd-home.webp 1400w, ../assets/img/dnd-home@2x.webp 2400w"
        sizes="(max-width: 900px) 100vw, 50vw" width="1400" height="875" loading="lazy" decoding="async"
-       alt="Menú principal de la mesa con tres tarjetas: crear personaje, dungeon master y unirse a la partida." data-en-alt="The main menu of the table with three cards: create a character, dungeon master, and join the game.">
+       alt="Menú principal de la mesa con tres tarjetas: crear personaje, dungeon master y unirse a la partida." data-en-alt="The main menu of the table with three cards: create a character, dungeon master, and join the game."></div>
           <figcaption data-en="Three ways in.">Tres puertas de entrada.</figcaption></figure>
       </div>
     </section>
     <nav class="siguiente revelar" style="--c:#ff7a2f">
       <a href="prometeo.html"><span class="meta" data-en="Next project">Siguiente proyecto</span><b data-en="Prometeo">Prometeo</b>
-        <img src="../assets/img/prometeo-inicio.webp" srcset="../assets/img/prometeo-inicio.webp 1400w, ../assets/img/prometeo-inicio@2x.webp 2400w"
-       sizes="40vw" width="1400" height="875" loading="lazy" decoding="async" style="view-transition-name:fig-prometeo"
-       alt="Interfaz de PROMETEO: en el centro un núcleo 3D con forma de diamante facetado naranja, partido en placas separadas con textura de circuito, rodeado de tarjetas de telemetría y con paneles laterales de modos, agentes, memoria y herramientas." data-en-alt="The PROMETEO interface: at the center, a 3D core shaped like a faceted orange diamond, split into separate plates with a circuit texture, ringed by telemetry cards, with side panels for modes, agents, memory and tools."></a>
+        <img src="../assets/img/prometeo-escenario.webp" srcset="../assets/img/prometeo-escenario.webp 1400w, ../assets/img/prometeo-escenario@2x.webp 1568w"
+       sizes="40vw" width="1400" height="603" loading="lazy" decoding="async" style="view-transition-name:fig-prometeo"
+       alt="El Escenario de PROMETEO: el núcleo de circuito naranja flota sobre su base, con una galaxia al fondo, las conversaciones a la izquierda y la barra de modos abajo." data-en-alt="The PROMETEO Stage: the orange circuit core floats above its base, with a galaxy behind it, conversations on the left and the mode bar along the bottom."></a>
     </nav>
   </article>
 </main>
