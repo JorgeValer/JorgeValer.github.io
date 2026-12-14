@@ -20,6 +20,8 @@ const INCLUIR = new Set([
   'nexus-proyecto', 'nexus-acceso', 'nexus-salud', 'nexus-registros', 'nexus-ajustes',
   'iterum-app-dashboard', 'iterum-app-proyectos', 'iterum-app-calendario',
   'iterum-proyecto', 'iterum-acceso',
+  'iterum-app-dashboard-v2', 'iterum-app-kanban', 'iterum-app-documentacion',
+  'iterum-app-gantt', 'iterum-app-equipos', 'iterum-app-usuarios',
   'dnd-galeria-mapas', 'dnd-previsualizacion-mapas', 'dnd-tablero',
   'dnd-master', 'dnd-mapas', 'dnd-home', 'dnd-personaje',
 ]);
